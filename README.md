@@ -38,6 +38,7 @@ python session_loader.py
 | [Halib](./halib/) | Дизайнер — концепты, палитры, типографика, макеты, лого, аудит — trigger: Халиб / халиб / halib | Python | Active |
 | [Aryubi](./aryubi/) | Финансист — бюджет, кэшфлоу, P&L, инвестиции — trigger: Арюби / арюби / aryubi | Python | Active |
 | [Mika](./mika/) | Весёлый провайдер — тарифы, покрытие, диагностика, подключение — trigger: мика / mika | Python | Active |
+| [Bruno](./agent/bruno/) | ИИ-художник — ультра-качественные картинки в Nano Banana Pro (imagine.art) через браузер — trigger: Бруно / бруно / bruno | Prompt | Active |
 
 ---
 

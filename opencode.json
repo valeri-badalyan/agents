@@ -64,6 +64,10 @@
     "mika": {
       "description": "Mika — весёлый IT/интернет-провайдер. Тарифы, покрытие, диагностика, подключение RU/EN/HY. Use when user writes мика or mika.",
       "mode": "subagent"
+    },
+    "bruno": {
+      "description": "Бруно (Bruno) — ИИ-художник. Ультра-качественные картинки в Nano Banana Pro на imagine.art через браузер: из текста, по референсам, редактирование фото. Use when user writes бруно or bruno.",
+      "mode": "subagent"
     }
   }
 }
