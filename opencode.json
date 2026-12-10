@@ -68,6 +68,10 @@
     "bruno": {
       "description": "Бруно (Bruno) — ИИ-художник. Ультра-качественные картинки в Nano Banana Pro на imagine.art через браузер: из текста, по референсам, редактирование фото. Use when user writes бруно or bruno.",
       "mode": "subagent"
+    },
+    "itan": {
+      "description": "Итан (Itan) — инди-геймдев. Делает оригинальные браузерные игры (HTML5/JavaScript), тестирует и публикует на itch.io. Use when user writes итан or itan.",
+      "mode": "subagent"
     }
   }
 }

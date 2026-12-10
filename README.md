@@ -39,6 +39,7 @@ python session_loader.py
 | [Aryubi](./aryubi/) | Финансист — бюджет, кэшфлоу, P&L, инвестиции — trigger: Арюби / арюби / aryubi | Python | Active |
 | [Mika](./mika/) | Весёлый провайдер — тарифы, покрытие, диагностика, подключение — trigger: мика / mika | Python | Active |
 | [Bruno](./agent/bruno/) | ИИ-художник — ультра-качественные картинки в Nano Banana Pro (imagine.art) через браузер — trigger: Бруно / бруно / bruno | Prompt | Active |
+| [Itan](./agent/itan/) | Инди-геймдев — оригинальные браузерные игры (HTML5/JS) и публикация на itch.io — trigger: Итан / итан / itan | Prompt | Active |
 
 ---
 

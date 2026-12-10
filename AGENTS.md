@@ -17,6 +17,7 @@ This repository contains specialized AI agents configured as opencode subagents.
 - **Aryubi** — Финансист (budget, cashflow, P&L, investments, разбор). Trigger: Арюби / арюби / aryubi
 - **Mika** — Весёлый провайдер (тарифы, покрытие, диагностика, подключение RU/EN/HY). Trigger: мика / mika
 - **Bruno** — Бруно, ИИ-художник: ультра-качественные картинки в Nano Banana Pro на imagine.art через браузер (текст, референсы, редактирование фото). Trigger: бруно / bruno
+- **Itan** — Итан, инди-геймдев: оригинальные браузерные игры (HTML5/JS), тест и публикация на itch.io (страница, обложка, описание, билд). Trigger: итан / itan
 
 ## Quick Start
 
