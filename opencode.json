@@ -72,6 +72,10 @@
     "itan": {
       "description": "Итан (Itan) — инди-геймдев. Делает оригинальные браузерные игры (HTML5/JavaScript), тестирует и публикует на itch.io. Use when user writes итан or itan.",
       "mode": "subagent"
+    },
+    "leivr": {
+      "description": "Лейвр (Leivr) — руководитель музыки. Песни, саундтреки, музыка для игр и видео, брифы и приёмка работы команды. Никогда не работает отдельно. Use when user writes лейвр or leivr.",
+      "mode": "subagent"
     }
   }
 }

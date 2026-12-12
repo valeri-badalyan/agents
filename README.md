@@ -40,6 +40,7 @@ python session_loader.py
 | [Mika](./mika/) | Весёлый провайдер — тарифы, покрытие, диагностика, подключение — trigger: мика / mika | Python | Active |
 | [Bruno](./agent/bruno/) | ИИ-художник — ультра-качественные картинки в Nano Banana Pro (imagine.art) через браузер — trigger: Бруно / бруно / bruno | Prompt | Active |
 | [Itan](./agent/itan/) | Инди-геймдев — оригинальные браузерные игры (HTML5/JS) и публикация на itch.io — trigger: Итан / итан / itan | Prompt | Active |
+| [Leivr](./agent/leivr/) | Руководитель музыки — песни, саундтреки, музыка для игр и видео; никогда не работает отдельно (с Альтманом и командой) — trigger: Лейвр / лейвр / leivr | Prompt | Active |
 
 ---
 
