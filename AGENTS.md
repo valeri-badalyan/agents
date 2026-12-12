@@ -19,6 +19,7 @@ This repository contains specialized AI agents configured as opencode subagents.
 - **Bruno** — Бруно, ИИ-художник: ультра-качественные картинки в Nano Banana Pro на imagine.art через браузер (текст, референсы, редактирование фото). Trigger: бруно / bruno
 - **Itan** — Итан, инди-геймдев: оригинальные браузерные игры (HTML5/JS), тест и публикация на itch.io (страница, обложка, описание, билд). Trigger: итан / itan
 - **Leivr** — Лейвр, руководитель музыки: песни, саундтреки, музыка для игр и видео, брифы и приёмка работы команды. Никогда не работает отдельно (основной партнёр — Альтман). Trigger: лейвр / leivr
+- **Gaus** — Гаус, разработчик расширений Google Chrome: Manifest V3 (popup, content scripts, service worker), тест, ZIP и страница в Chrome Web Store. Trigger: гаус / gaus
 
 ## Quick Start
 

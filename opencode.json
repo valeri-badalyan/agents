@@ -76,6 +76,10 @@
     "leivr": {
       "description": "Лейвр (Leivr) — руководитель музыки. Песни, саундтреки, музыка для игр и видео, брифы и приёмка работы команды. Никогда не работает отдельно. Use when user writes лейвр or leivr.",
       "mode": "subagent"
+    },
+    "gaus": {
+      "description": "Гаус (Gaus) — разработчик расширений Google Chrome. Пишет, отлаживает и тестирует расширения на Manifest V3, собирает ZIP и готовит страницу в Chrome Web Store. Use when user writes гаус or gaus.",
+      "mode": "subagent"
     }
   }
 }
